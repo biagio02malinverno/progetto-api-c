@@ -2,44 +2,21 @@
   "version": "2.0.0",
   "tasks": [
     {
-      "label": "Demo completa (compila, genera test, misura tempi)",
+      "label": "Compila ed esegui su test/input.txt",
       "type": "shell",
-      "windows": { "command": "powershell -NoProfile -ExecutionPolicy Bypass -File demo.ps1" },
-      "linux": { "command": "bash demo.sh" },
-      "osx": { "command": "bash demo.sh" },
+      "windows": { "command": "cmd /c \"echo.| esegui.bat\"" },
+      "linux": { "command": "bash esegui.sh" },
+      "osx": { "command": "bash esegui.sh" },
       "group": { "kind": "build", "isDefault": true },
       "problemMatcher": []
     },
     {
-      "label": "Compila progetto-api",
+      "label": "Compila (debug)",
       "type": "shell",
-      "command": "gcc",
-      "args": ["-g", "-O2", "-Wall", "-o", "build/progetto-api", "src/progetto-api.c"],
-      "windows": {
-        "command": "cmd",
-        "args": ["/c", "if not exist build mkdir build && gcc -g -O2 -Wall -o build/progetto-api.exe src/progetto-api.c"]
-      },
-      "linux": { "command": "bash", "args": ["-c", "mkdir -p build && gcc -g -O2 -Wall -o build/progetto-api src/progetto-api.c"] },
-      "osx": { "command": "bash", "args": ["-c", "mkdir -p build && gcc -g -O2 -Wall -o build/progetto-api src/progetto-api.c"] },
+      "windows": { "command": "cmd /c \"if not exist build mkdir build && gcc -g -o build\\progetto-api.exe src\\progetto-api.c\"" },
+      "linux": { "command": "mkdir -p build && gcc -g -o build/progetto-api src/progetto-api.c" },
+      "osx": { "command": "mkdir -p build && gcc -g -o build/progetto-api src/progetto-api.c" },
       "problemMatcher": ["$gcc"]
-    },
-    {
-      "label": "Esegui su un file di test",
-      "type": "shell",
-      "dependsOn": "Compila progetto-api",
-      "windows": { "command": "cmd /c \"build\\progetto-api.exe < test\\${input:fileTest}.txt\"" },
-      "linux": { "command": "./build/progetto-api < test/${input:fileTest}.txt | head -50" },
-      "osx": { "command": "./build/progetto-api < test/${input:fileTest}.txt | head -50" },
-      "problemMatcher": []
-    }
-  ],
-  "inputs": [
-    {
-      "id": "fileTest",
-      "type": "pickString",
-      "description": "Quale file di test? (i file grandi si creano con la Demo completa)",
-      "options": ["esempio", "piccolo", "medio", "grande", "enorme"],
-      "default": "esempio"
     }
   ]
 }

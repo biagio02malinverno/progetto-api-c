@@ -1,0 +1,1000 @@
+aggiungi-stazione 3136 8 161 22 294 32 133 18 14 194
+aggiungi-stazione 4119 2 217 73
+aggiungi-stazione 4690 4 23 115 71 33
+aggiungi-stazione 2382 5 25 57 102 150 46
+aggiungi-stazione 1304 8 264 117 85 32 46 244 65 276
+aggiungi-stazione 3511 2 277 97
+aggiungi-stazione 3908 8 224 87 35 34 125 36 92 57
+aggiungi-stazione 4836 6 42 54 45 38 56 30
+aggiungi-stazione 658 4 27 220 39 201
+aggiungi-stazione 2239 8 23 218 31 290 189 57 34 277
+aggiungi-stazione 693 7 67 40 68 171 64 134 227
+aggiungi-stazione 3170 5 43 49 147 51 247
+aggiungi-stazione 2098 1 25
+aggiungi-stazione 4601 2 78 110
+aggiungi-stazione 4804 6 299 220 228 103 12 112
+aggiungi-stazione 4590 5 67 99 24 80 177
+aggiungi-stazione 2405 5 132 45 134 280 45
+aggiungi-stazione 2970 3 171 22 19
+aggiungi-stazione 2137 7 114 121 117 40 200 72 66
+aggiungi-stazione 2804 6 28 146 12 119 122 237
+aggiungi-stazione 3947 8 199 20 37 14 232 111 45 20
+aggiungi-stazione 4771 7 29 73 233 66 67 171 16
+aggiungi-stazione 3948 8 32 15 164 225 29 159 28 12
+aggiungi-stazione 4281 2 219 156
+aggiungi-stazione 3434 6 51 41 21 267 15 251
+aggiungi-stazione 933 3 80 35 37
+aggiungi-stazione 3671 3 300 61 25
+aggiungi-stazione 1517 1 11
+aggiungi-stazione 2839 8 16 53 12 109 47 190 108 21
+aggiungi-stazione 4948 5 188 11 132 255 15
+aggiungi-stazione 3493 2 195 262
+aggiungi-stazione 647 7 156 35 72 41 114 183 87
+aggiungi-stazione 1851 3 50 54 37
+aggiungi-stazione 1797 6 103 222 11 275 207 279
+aggiungi-stazione 491 2 182 126
+aggiungi-stazione 289 6 105 67 184 116 163 27
+aggiungi-stazione 2937 6 190 105 48 139 251 13
+aggiungi-stazione 456 8 226 77 71 171 124 43 15 47
+aggiungi-stazione 3946 5 183 64 28 152 162
+aggiungi-stazione 994 4 122 286 72 85
+aggiungi-stazione 3718 4 156 125 18 43
+aggiungi-stazione 2973 3 206 20 272
+aggiungi-stazione 4870 6 11 110 75 70 297 81
+aggiungi-stazione 2309 7 131 105 55 16 133 77 20
+aggiungi-stazione 80 2 37 275
+aggiungi-stazione 2371 6 188 202 175 10 72 247
+aggiungi-stazione 2999 4 39 239 41 47
+aggiungi-stazione 3108 2 218 64
+aggiungi-stazione 4220 7 155 46 67 116 80 29 12
+aggiungi-stazione 2938 6 147 280 46 42 63 166
+aggiungi-stazione 2064 6 51 271 233 217 211 72
+aggiungi-stazione 1361 7 124 24 22 161 104 95 23
+aggiungi-stazione 3091 2 80 61
+aggiungi-stazione 1373 3 149 77 15
+aggiungi-stazione 1300 1 150
+aggiungi-stazione 312 7 214 127 55 279 19 237 16
+aggiungi-stazione 3016 5 167 149 21 40 29
+aggiungi-stazione 4967 6 149 65 21 64 46 37
+aggiungi-stazione 3260 3 14 23 221
+aggiungi-stazione 2399 1 41
+aggiungi-stazione 3401 2 161 242
+aggiungi-stazione 2702 2 194 79
+aggiungi-stazione 975 5 33 238 128 51 91
+aggiungi-stazione 1813 4 21 151 213 79
+aggiungi-stazione 4105 2 213 19
+aggiungi-stazione 3115 7 47 222 79 287 71 165 66
+aggiungi-stazione 2523 3 42 37 30
+aggiungi-stazione 664 8 270 48 275 233 144 271 55 74
+aggiungi-stazione 1771 1 22
+aggiungi-stazione 1283 5 30 50 185 18 64
+aggiungi-stazione 4565 7 80 60 166 27 88 41 65
+aggiungi-stazione 2388 7 250 38 70 84 45 38 201
+aggiungi-stazione 4838 1 125
+aggiungi-stazione 2458 8 141 19 273 24 76 173 19 152
+aggiungi-stazione 1415 5 141 295 190 12 20
+aggiungi-stazione 3927 4 146 66 27 249
+aggiungi-stazione 4522 7 98 189 28 239 30 218 46
+aggiungi-stazione 2530 8 84 192 35 17 194 63 185 63
+aggiungi-stazione 1239 3 48 68 90
+aggiungi-stazione 349 2 140 23
+aggiungi-stazione 3557 5 60 28 77 179 134
+aggiungi-stazione 194 8 50 34 228 197 178 197 180 79
+aggiungi-stazione 3203 7 54 184 65 228 271 64 25
+aggiungi-stazione 3870 4 299 213 87 170
+aggiungi-stazione 1312 1 48
+aggiungi-stazione 30 3 38 48 21
+aggiungi-stazione 3001 7 39 41 251 64 280 271 194
+aggiungi-stazione 1780 8 105 61 258 80 135 34 29 18
+aggiungi-stazione 1129 6 75 175 218 241 182 46
+aggiungi-stazione 1273 4 292 60 221 30
+aggiungi-stazione 2455 5 55 39 209 118 72
+aggiungi-stazione 3863 6 90 94 70 16 174 282
+aggiungi-stazione 3823 5 48 27 90 11 33
+aggiungi-stazione 1087 6 65 185 114 170 98 75
+aggiungi-stazione 638 1 207
+aggiungi-stazione 2732 8 165 67 97 265 208 294 21 78
+aggiungi-stazione 1708 1 52
+aggiungi-stazione 4377 1 294
+aggiungi-stazione 4538 4 127 119 189 231
+aggiungi-stazione 555 1 14
+aggiungi-stazione 809 3 90 88 59
+aggiungi-stazione 4083 2 24 33
+aggiungi-stazione 690 5 54 150 65 63 92
+aggiungi-stazione 1103 2 130 59
+aggiungi-stazione 669 4 289 78 36 80
+aggiungi-stazione 2900 1 76
+aggiungi-stazione 581 7 41 296 38 95 254 54 149
+aggiungi-stazione 872 2 103 41
+aggiungi-stazione 3002 7 166 69 114 29 126 155 80
+aggiungi-stazione 168 2 283 61
+aggiungi-stazione 880 6 282 35 65 29 22 75
+aggiungi-stazione 4310 2 215 39
+aggiungi-stazione 1662 5 43 284 67 108 45
+aggiungi-stazione 1854 6 23 222 78 21 93 18
+aggiungi-stazione 277 6 64 229 64 50 241 220
+aggiungi-stazione 1641 8 169 296 67 58 293 223 44 225
+aggiungi-stazione 2733 7 118 22 72 283 213 43 248
+aggiungi-stazione 315 3 72 215 47
+aggiungi-stazione 1784 2 117 110
+aggiungi-stazione 4604 7 138 80 189 295 60 71 58
+aggiungi-stazione 4780 1 230
+aggiungi-stazione 1693 6 60 53 153 45 260 75
+aggiungi-stazione 2101 5 217 162 58 57 239
+aggiungi-stazione 3605 4 58 235 153 257
+aggiungi-stazione 579 4 274 147 71 255
+aggiungi-stazione 2910 6 236 38 288 200 73 123
+aggiungi-stazione 2093 7 295 270 264 44 262 188 292
+aggiungi-stazione 1235 5 256 24 24 231 48
+aggiungi-stazione 2753 8 182 23 113 45 216 50 297 60
+aggiungi-stazione 4227 6 284 197 187 146 57 53
+aggiungi-stazione 257 6 105 157 19 46 176 258
+aggiungi-stazione 3302 4 285 290 271 63
+aggiungi-stazione 4660 6 88 177 245 272 79 64
+aggiungi-stazione 4588 4 14 36 74 274
+aggiungi-stazione 4192 5 10 158 144 159 251
+aggiungi-stazione 3720 8 48 155 75 210 20 188 261 21
+aggiungi-stazione 1823 5 233 150 45 132 149
+aggiungi-stazione 4855 2 221 289
+aggiungi-stazione 1896 1 142
+aggiungi-stazione 571 6 73 62 15 299 182 292
+aggiungi-stazione 2881 5 19 38 266 73 97
+aggiungi-stazione 3128 2 62 199
+aggiungi-stazione 3565 1 89
+aggiungi-stazione 1159 3 153 107 162
+aggiungi-stazione 1778 3 294 80 236
+aggiungi-stazione 2895 3 88 279 203
+aggiungi-stazione 1284 2 56 65
+aggiungi-stazione 603 2 80 108
+aggiungi-stazione 3938 2 96 21
+aggiungi-stazione 4935 1 283
+aggiungi-auto 1641 15
+pianifica-percorso 456 581
+aggiungi-auto 2455 75
+rottama-auto 2137 999
+pianifica-percorso 80 2137
+aggiungi-auto 3002 94
+aggiungi-stazione 498 5 50 76 93 10 248
+pianifica-percorso 2970 1103
+aggiungi-auto 4771 144
+rottama-auto 1641 169
+aggiungi-auto 3908 116
+pianifica-percorso 2405 880
+rottama-auto 4690 115
+rottama-auto 491 126
+aggiungi-auto 1517 155
+aggiungi-stazione 254 1 10
+demolisci-stazione 4227
+pianifica-percorso 4604 2900
+pianifica-percorso 289 2804
+pianifica-percorso 3493 3136
+aggiungi-stazione 1284 5 199 202 220 112 26
+aggiungi-auto 349 24
+aggiungi-auto 3128 180
+aggiungi-auto 1182 112
+pianifica-percorso 2733 555
+rottama-auto 3493 195
+pianifica-percorso 2881 3718
+aggiungi-auto 1986 248
+pianifica-percorso 581 1283
+aggiungi-stazione 1415 6 92 87 106 205 183 50
+pianifica-percorso 3170 4588
+aggiungi-auto 668 160
+pianifica-percorso 1312 2530
+pianifica-percorso 3870 1361
+pianifica-percorso 4522 3170
+demolisci-stazione 1284
+pianifica-percorso 2371 933
+aggiungi-stazione 3934 3 70 186 215
+pianifica-percorso 315 579
+aggiungi-stazione 2174 4 254 276 180 39
+rottama-auto 3557 999
+demolisci-stazione 289
+aggiungi-stazione 3948 1 33
+aggiungi-stazione 4279 3 37 43 11
+aggiungi-auto 2733 151
+aggiungi-auto 154 229
+aggiungi-auto 3946 192
+aggiungi-stazione 2182 3 294 20 153
+pianifica-percorso 1312 2064
+pianifica-percorso 1693 2405
+aggiungi-auto 4604 233
+aggiungi-stazione 2710 3 230 298 123
+pianifica-percorso 647 456
+aggiungi-stazione 2277 2 140 96
+rottama-auto 3948 28
+rottama-auto 4590 80
+demolisci-stazione 1780
+aggiungi-auto 4690 131
+aggiungi-auto 2171 271
+pianifica-percorso 2881 1517
+aggiungi-stazione 2671 4 225 106 149 245
+pianifica-percorso 2895 3001
+pianifica-percorso 3434 658
+aggiungi-stazione 3227 4 81 170 109 237
+rottama-auto 1304 999
+pianifica-percorso 4377 1708
+rottama-auto 4377 999
+aggiungi-stazione 4577 6 174 112 185 15 221 214
+pianifica-percorso 4804 1087
+pianifica-percorso 1823 3108
+pianifica-percorso 1235 3870
+pianifica-percorso 3115 4310
+pianifica-percorso 1235 4220
+aggiungi-stazione 773 3 170 94 15
+pianifica-percorso 2839 2458
+pianifica-percorso 1823 3823
+pianifica-percorso 1103 2388
+rottama-auto 4119 73
+rottama-auto 4935 999
+pianifica-percorso 2732 3227
+rottama-auto 1312 999
+demolisci-stazione 6371
+aggiungi-stazione 3563 3 248 249 238
+aggiungi-auto 4522 22
+demolisci-stazione 6464
+pianifica-percorso 1129 4780
+rottama-auto 4192 10
+pianifica-percorso 2277 4522
+pianifica-percorso 693 2732
+rottama-auto 3128 62
+pianifica-percorso 491 1235
+pianifica-percorso 4870 3565
+aggiungi-stazione 4683 3 140 156 23
+aggiungi-stazione 4381 1 115
+aggiungi-auto 312 284
+aggiungi-auto 4604 213
+pianifica-percorso 498 1361
+pianifica-percorso 2405 1373
+aggiungi-auto 2895 129
+demolisci-stazione 6889
+aggiungi-stazione 366 5 32 285 139 215 167
+aggiungi-auto 3605 266
+aggiungi-auto 977 184
+pianifica-percorso 1771 2101
+aggiungi-auto 1273 65
+aggiungi-stazione 3213 6 200 16 137 221 36 100
+pianifica-percorso 4780 693
+pianifica-percorso 498 994
+aggiungi-stazione 1491 1 295
+rottama-auto 2137 72
+pianifica-percorso 3213 4804
+pianifica-percorso 2530 4771
+pianifica-percorso 2455 4855
+demolisci-stazione 4083
+pianifica-percorso 1662 1778
+aggiungi-stazione 3572 2 53 241
+aggiungi-auto 3108 17
+aggiungi-auto 3108 16
+aggiungi-auto 2671 146
+rottama-auto 2137 66
+aggiungi-stazione 317 6 116 256 76 146 263 263
+aggiungi-stazione 3511 3 270 251 169
+pianifica-percorso 1415 257
+aggiungi-auto 3572 36
+pianifica-percorso 3434 30
+rottama-auto 2895 999
+aggiungi-stazione 1155 6 65 176 44 127 177 175
+rottama-auto 3115 999
+aggiungi-auto 3434 273
+aggiungi-auto 3720 96
+aggiungi-auto 2455 52
+aggiungi-stazione 2176 4 204 108 183 145
+demolisci-stazione 4192
+aggiungi-stazione 2436 1 104
+pianifica-percorso 1708 2239
+rottama-auto 2881 266
+rottama-auto 3203 999
+pianifica-percorso 1851 3938
+pianifica-percorso 315 1273
+pianifica-percorso 3947 2900
+aggiungi-stazione 91 4 43 20 249 209
+aggiungi-stazione 1004 5 11 185 208 103 270
+pianifica-percorso 3572 2101
+aggiungi-auto 2970 149
+aggiungi-stazione 1775 6 253 80 160 235 131 90
+pianifica-percorso 4577 669
+aggiungi-auto 3938 36
+aggiungi-auto 1896 114
+demolisci-stazione 6440
+pianifica-percorso 2098 3947
+pianifica-percorso 2182 4771
+rottama-auto 366 167
+aggiungi-stazione 634 1 248
+pianifica-percorso 1300 4771
+pianifica-percorso 1103 1155
+pianifica-percorso 1239 4870
+rottama-auto 498 10
+aggiungi-auto 4690 290
+rottama-auto 1797 999
+demolisci-stazione 6107
+pianifica-percorso 2101 3947
+pianifica-percorso 773 2970
+pianifica-percorso 773 3718
+pianifica-percorso 3260 3947
+rottama-auto 3227 999
+aggiungi-auto 168 144
+rottama-auto 456 15
+aggiungi-auto 3091 90
+aggiungi-stazione 1648 2 191 52
+aggiungi-auto 4690 124
+aggiungi-stazione 1064 2 176 66
+aggiungi-auto 3572 267
+pianifica-percorso 3671 3302
+aggiungi-auto 579 178
+pianifica-percorso 3563 1129
+aggiungi-auto 872 14
+aggiungi-auto 4174 199
+pianifica-percorso 579 4220
+aggiungi-stazione 2366 3 243 92 52
+pianifica-percorso 4281 2064
+pianifica-percorso 1155 4105
+pianifica-percorso 1708 277
+aggiungi-auto 872 157
+demolisci-stazione 491
+pianifica-percorso 1775 1693
+pianifica-percorso 3908 1373
+pianifica-percorso 1823 3563
+pianifica-percorso 603 690
+pianifica-percorso 2881 3002
+rottama-auto 4855 289
+demolisci-stazione 257
+pianifica-percorso 4105 2098
+pianifica-percorso 2101 690
+pianifica-percorso 2732 2881
+pianifica-percorso 315 2098
+rottama-auto 1235 231
+demolisci-stazione 194
+rottama-auto 634 999
+rottama-auto 2839 47
+rottama-auto 2366 52
+rottama-auto 2309 999
+demolisci-stazione 1648
+pianifica-percorso 1129 3213
+rottama-auto 3091 80
+rottama-auto 456 124
+demolisci-stazione 6494
+aggiungi-auto 1064 42
+aggiungi-auto 1240 170
+pianifica-percorso 2938 2064
+rottama-auto 3671 61
+aggiungi-auto 1159 19
+demolisci-stazione 1708
+aggiungi-auto 1620 210
+aggiungi-auto 2938 292
+demolisci-stazione 2895
+aggiungi-auto 3136 36
+rottama-auto 2277 999
+pianifica-percorso 4522 2458
+rottama-auto 872 41
+demolisci-stazione 3565
+demolisci-stazione 6430
+pianifica-percorso 1415 3870
+aggiungi-stazione 312 5 63 177 165 86 248
+demolisci-stazione 1896
+aggiungi-auto 1409 226
+aggiungi-auto 4377 109
+pianifica-percorso 3908 2176
+aggiungi-auto 1784 15
+pianifica-percorso 1415 2064
+pianifica-percorso 3002 91
+pianifica-percorso 4565 647
+pianifica-percorso 634 4601
+aggiungi-auto 2733 15
+pianifica-percorso 2839 1517
+aggiungi-auto 1851 15
+aggiungi-auto 933 232
+rottama-auto 1239 90
+rottama-auto 1087 114
+pianifica-percorso 3671 1641
+pianifica-percorso 1797 3213
+aggiungi-stazione 3930 5 260 194 24 235 281
+pianifica-percorso 1300 3016
+aggiungi-stazione 10 3 191 110 236
+rottama-auto 3493 999
+pianifica-percorso 1662 3128
+rottama-auto 3863 94
+pianifica-percorso 1517 1283
+aggiungi-auto 2900 193
+pianifica-percorso 3946 2182
+pianifica-percorso 1235 1239
+aggiungi-auto 4871 123
+aggiungi-stazione 4652 6 294 17 175 286 175 208
+aggiungi-stazione 267 5 250 92 50 245 255
+rottama-auto 1103 59
+rottama-auto 3434 21
+rottama-auto 3863 999
+aggiungi-auto 4424 256
+aggiungi-stazione 4383 5 275 114 127 86 226
+aggiungi-auto 3401 132
+pianifica-percorso 1491 1784
+rottama-auto 2530 999
+pianifica-percorso 933 2970
+demolisci-stazione 773
+rottama-auto 1491 999
+pianifica-percorso 2973 1103
+aggiungi-auto 2702 57
+pianifica-percorso 4771 3170
+pianifica-percorso 4948 2174
+pianifica-percorso 2064 4690
+pianifica-percorso 4935 1797
+aggiungi-auto 647 29
+pianifica-percorso 880 3938
+pianifica-percorso 1087 1491
+rottama-auto 4660 64
+pianifica-percorso 664 647
+aggiungi-auto 1693 238
+aggiungi-auto 2371 231
+aggiungi-auto 2839 68
+aggiungi-stazione 3599 6 110 80 24 60 207 114
+rottama-auto 603 108
+aggiungi-stazione 254 6 65 220 136 110 220 118
+pianifica-percorso 3948 3260
+rottama-auto 4690 290
+aggiungi-auto 581 36
+aggiungi-stazione 27 5 108 156 49 111 182
+pianifica-percorso 3572 693
+pianifica-percorso 2436 4604
+demolisci-stazione 6045
+aggiungi-auto 3016 88
+aggiungi-stazione 2989 3 18 189 296
+rottama-auto 3203 64
+aggiungi-stazione 91 5 82 235 163 293 160
+pianifica-percorso 498 168
+pianifica-percorso 2405 1361
+pianifica-percorso 2839 4281
+aggiungi-stazione 2733 5 263 288 276 176 80
+aggiungi-stazione 4859 2 104 98
+aggiungi-stazione 3119 2 36 86
+aggiungi-stazione 2611 4 215 243 76 49
+aggiungi-stazione 1376 2 59 157
+pianifica-percorso 3302 690
+demolisci-stazione 693
+rottama-auto 2137 999
+pianifica-percorso 4105 1376
+aggiungi-stazione 254 5 228 32 171 118 185
+aggiungi-auto 634 275
+pianifica-percorso 1004 634
+aggiungi-stazione 4117 5 179 172 269 101 211
+rottama-auto 2671 999
+pianifica-percorso 571 2900
+rottama-auto 1813 151
+pianifica-percorso 2405 3260
+aggiungi-auto 277 191
+pianifica-percorso 555 3170
+pianifica-percorso 1376 1771
+rottama-auto 2938 46
+rottama-auto 4310 39
+pianifica-percorso 1129 1415
+rottama-auto 10 191
+aggiungi-auto 3136 61
+pianifica-percorso 603 3128
+aggiungi-auto 3986 299
+rottama-auto 3091 90
+aggiungi-auto 634 293
+pianifica-percorso 2753 4836
+aggiungi-auto 3863 222
+aggiungi-auto 2405 244
+aggiungi-auto 4780 106
+aggiungi-stazione 3615 1 31
+aggiungi-auto 2989 210
+aggiungi-auto 4604 261
+pianifica-percorso 933 1851
+aggiungi-stazione 3501 3 290 29 247
+pianifica-percorso 2523 91
+pianifica-percorso 1771 27
+aggiungi-auto 2182 128
+demolisci-stazione 3227
+pianifica-percorso 4660 2839
+aggiungi-auto 658 97
+demolisci-stazione 6548
+pianifica-percorso 3671 4660
+rottama-auto 4935 999
+demolisci-stazione 6226
+demolisci-stazione 2366
+pianifica-percorso 3948 3401
+aggiungi-auto 3823 83
+pianifica-percorso 3908 3563
+aggiungi-auto 4565 154
+pianifica-percorso 1235 1283
+demolisci-stazione 10
+aggiungi-auto 267 208
+aggiungi-auto 3136 35
+pianifica-percorso 1517 975
+demolisci-stazione 267
+pianifica-percorso 3557 312
+aggiungi-auto 4499 187
+pianifica-percorso 498 30
+rottama-auto 315 215
+aggiungi-stazione 4262 3 130 220 160
+pianifica-percorso 3557 2804
+aggiungi-auto 3870 208
+aggiungi-auto 3091 71
+rottama-auto 4870 75
+pianifica-percorso 2388 3870
+pianifica-percorso 3203 1771
+pianifica-percorso 4804 4522
+rottama-auto 4935 999
+pianifica-percorso 2093 571
+pianifica-percorso 2182 168
+pianifica-percorso 4838 2371
+pianifica-percorso 2101 2973
+pianifica-percorso 3260 3002
+pianifica-percorso 3718 1004
+demolisci-stazione 1235
+aggiungi-auto 4105 295
+pianifica-percorso 2733 3870
+pianifica-percorso 3615 4220
+aggiungi-auto 3511 235
+aggiungi-stazione 4586 2 133 269
+aggiungi-auto 168 180
+aggiungi-stazione 4601 5 209 27 300 157 39
+pianifica-percorso 2970 3213
+pianifica-percorso 2804 1361
+rottama-auto 1662 999
+pianifica-percorso 3434 1312
+aggiungi-auto 3170 266
+pianifica-percorso 4586 2277
+aggiungi-auto 3401 217
+aggiungi-auto 2093 297
+pianifica-percorso 3136 3557
+pianifica-percorso 3115 4859
+pianifica-percorso 3671 3260
+pianifica-percorso 1813 4836
+aggiungi-stazione 4826 1 14
+aggiungi-stazione 1993 6 187 221 154 286 250 174
+rottama-auto 1823 132
+aggiungi-auto 3302 173
+pianifica-percorso 1239 2436
+aggiungi-auto 4855 165
+pianifica-percorso 498 2937
+aggiungi-stazione 1066 4 249 265 56 53
+pianifica-percorso 2530 2973
+pianifica-percorso 2137 456
+pianifica-percorso 3002 3930
+pianifica-percorso 80 638
+aggiungi-auto 2405 212
+aggiungi-auto 658 262
+aggiungi-stazione 4962 6 204 181 25 291 209 70
+pianifica-percorso 2405 3605
+pianifica-percorso 4565 349
+aggiungi-auto 317 93
+pianifica-percorso 4377 3947
+aggiungi-stazione 622 3 296 55 265
+aggiungi-auto 1004 151
+aggiungi-stazione 2014 2 35 104
+rottama-auto 3401 242
+aggiungi-auto 2567 190
+pianifica-percorso 1283 638
+pianifica-percorso 4836 1993
+aggiungi-stazione 1700 1 244
+pianifica-percorso 3908 1103
+aggiungi-auto 2671 126
+aggiungi-stazione 2064 6 232 155 80 248 143 187
+aggiungi-stazione 1835 3 250 180 60
+aggiungi-auto 669 36
+rottama-auto 4279 11
+aggiungi-stazione 2831 2 89 62
+pianifica-percorso 809 664
+pianifica-percorso 1778 1835
+aggiungi-auto 1655 290
+rottama-auto 4310 999
+pianifica-percorso 1361 4780
+demolisci-stazione 3401
+rottama-auto 2523 999
+pianifica-percorso 1993 975
+aggiungi-stazione 1584 6 238 166 227 164 243 160
+rottama-auto 1376 157
+aggiungi-stazione 2290 2 233 126
+aggiungi-auto 622 244
+pianifica-percorso 1993 3002
+demolisci-stazione 880
+pianifica-percorso 3108 975
+pianifica-percorso 3203 4962
+aggiungi-stazione 2299 5 60 244 175 162 148
+pianifica-percorso 3302 4310
+aggiungi-stazione 1376 2 97 231
+pianifica-percorso 933 4935
+aggiungi-stazione 3599 2 52 53
+rottama-auto 638 999
+rottama-auto 4967 999
+aggiungi-stazione 1548 1 251
+pianifica-percorso 4377 2937
+aggiungi-auto 3572 266
+aggiungi-auto 1103 149
+pianifica-percorso 312 3908
+pianifica-percorso 2733 603
+demolisci-stazione 2733
+aggiungi-stazione 994 6 197 151 206 256 200 139
+pianifica-percorso 2277 27
+pianifica-percorso 2093 690
+aggiungi-auto 2523 203
+pianifica-percorso 2174 4604
+aggiungi-auto 2458 19
+aggiungi-stazione 1361 6 110 75 193 200 54 273
+aggiungi-stazione 4325 2 26 212
+aggiungi-auto 3203 48
+rottama-auto 1129 182
+rottama-auto 4586 269
+aggiungi-auto 4105 48
+pianifica-percorso 4771 1300
+rottama-auto 2881 19
+aggiungi-auto 581 219
+pianifica-percorso 3091 1993
+pianifica-percorso 1778 2458
+pianifica-percorso 2405 2176
+pianifica-percorso 80 4948
+pianifica-percorso 3605 168
+aggiungi-auto 1021 155
+pianifica-percorso 2239 2174
+aggiungi-stazione 1139 6 98 297 115 184 165 29
+pianifica-percorso 2910 4588
+aggiungi-auto 3934 90
+pianifica-percorso 669 1778
+aggiungi-stazione 3958 1 160
+aggiungi-stazione 1200 6 39 190 69 144 23 21
+aggiungi-auto 4838 187
+aggiungi-stazione 4765 5 206 164 180 108 26
+aggiungi-auto 2458 296
+aggiungi-auto 1641 59
+pianifica-percorso 3501 3870
+pianifica-percorso 3927 168
+demolisci-stazione 4538
+rottama-auto 4262 130
+rottama-auto 3434 273
+pianifica-percorso 2455 2382
+pianifica-percorso 3870 1517
+aggiungi-stazione 3275 5 19 300 116 68 23
+demolisci-stazione 2970
+pianifica-percorso 317 2671
+pianifica-percorso 2804 3927
+rottama-auto 4660 999
+demolisci-stazione 6388
+aggiungi-auto 4962 76
+pianifica-percorso 1778 3302
+aggiungi-stazione 4601 3 162 102 23
+aggiungi-stazione 4096 3 145 227 65
+pianifica-percorso 456 1239
+aggiungi-stazione 1925 1 63
+rottama-auto 3947 232
+pianifica-percorso 3170 4281
+pianifica-percorso 277 1823
+aggiungi-stazione 1685 6 193 60 285 189 265 133
+pianifica-percorso 3870 315
+aggiungi-stazione 1509 1 10
+pianifica-percorso 690 4522
+demolisci-stazione 80
+pianifica-percorso 2753 1273
+aggiungi-auto 2101 207
+aggiungi-auto 3720 125
+aggiungi-stazione 1851 4 265 267 35 215
+pianifica-percorso 2831 4826
+aggiungi-stazione 1502 1 154
+aggiungi-stazione 1778 4 137 254 145 120
+pianifica-percorso 312 2938
+aggiungi-auto 2973 100
+rottama-auto 277 999
+rottama-auto 3908 35
+pianifica-percorso 647 4586
+aggiungi-stazione 1502 4 116 202 136 229
+pianifica-percorso 3501 579
+demolisci-stazione 647
+pianifica-percorso 3128 603
+pianifica-percorso 872 3718
+rottama-auto 4948 132
+demolisci-stazione 4962
+pianifica-percorso 4577 4660
+rottama-auto 3170 999
+rottama-auto 622 999
+demolisci-stazione 3605
+aggiungi-auto 27 203
+aggiungi-stazione 1671 2 210 14
+pianifica-percorso 168 3934
+pianifica-percorso 4859 2973
+rottama-auto 1239 68
+pianifica-percorso 2702 4765
+aggiungi-auto 4855 21
+aggiungi-auto 3958 126
+aggiungi-auto 1376 46
+pianifica-percorso 1502 2399
+pianifica-percorso 366 1823
+aggiungi-stazione 3863 2 25 252
+aggiungi-stazione 1395 6 120 229 58 232 149 97
+aggiungi-stazione 3956 3 289 98 45
+aggiungi-auto 3946 117
+pianifica-percorso 315 4838
+pianifica-percorso 3930 3119
+pianifica-percorso 277 3563
+pianifica-percorso 30 4780
+rottama-auto 1851 37
+demolisci-stazione 4660
+pianifica-percorso 2910 1066
+demolisci-stazione 6827
+aggiungi-auto 1813 217
+pianifica-percorso 27 1700
+pianifica-percorso 1304 4377
+pianifica-percorso 4683 3302
+pianifica-percorso 2937 3930
+pianifica-percorso 1771 2938
+rottama-auto 2388 84
+aggiungi-auto 1103 193
+rottama-auto 3934 90
+pianifica-percorso 1813 2530
+rottama-auto 2999 999
+aggiungi-stazione 2425 6 255 51 11 224 201 37
+demolisci-stazione 658
+pianifica-percorso 3091 2399
+aggiungi-stazione 3508 6 128 99 247 125 184 151
+pianifica-percorso 2999 872
+aggiungi-auto 4765 146
+pianifica-percorso 3870 1700
+rottama-auto 2710 999
+pianifica-percorso 30 1778
+pianifica-percorso 2399 2831
+pianifica-percorso 3938 2455
+rottama-auto 1775 131
+aggiungi-stazione 2035 2 159 275
+rottama-auto 2399 999
+pianifica-percorso 3908 2710
+pianifica-percorso 4377 4577
+pianifica-percorso 3213 2973
+rottama-auto 1584 999
+pianifica-percorso 4804 1004
+aggiungi-stazione 3358 4 169 229 115 157
+rottama-auto 3718 999
+pianifica-percorso 168 3493
+aggiungi-stazione 1876 2 27 190
+aggiungi-stazione 4337 4 44 254 85 135
+pianifica-percorso 638 3136
+aggiungi-auto 1300 34
+pianifica-percorso 690 3493
+aggiungi-stazione 3493 1 65
+pianifica-percorso 4683 30
+demolisci-stazione 6678
+pianifica-percorso 3016 277
+demolisci-stazione 498
+aggiungi-stazione 62 6 195 56 16 267 274 229
+pianifica-percorso 4096 3823
+aggiungi-auto 2900 40
+aggiungi-stazione 1466 1 63
+rottama-auto 4859 104
+pianifica-percorso 277 2671
+rottama-auto 1775 999
+demolisci-stazione 4604
+aggiungi-auto 1590 199
+pianifica-percorso 2277 1797
+pianifica-percorso 1854 2064
+pianifica-percorso 30 2035
+aggiungi-stazione 2584 2 172 98
+pianifica-percorso 4377 1300
+demolisci-stazione 3511
+pianifica-percorso 2999 4377
+pianifica-percorso 3946 3599
+pianifica-percorso 3016 2523
+demolisci-stazione 6286
+pianifica-percorso 2671 2137
+rottama-auto 2973 100
+aggiungi-auto 3128 244
+aggiungi-auto 1778 87
+aggiungi-auto 4119 72
+rottama-auto 3671 25
+pianifica-percorso 3927 277
+aggiungi-auto 3934 238
+demolisci-stazione 2999
+pianifica-percorso 2523 3956
+pianifica-percorso 1517 2382
+pianifica-percorso 1129 2014
+demolisci-stazione 6833
+pianifica-percorso 2611 1283
+aggiungi-stazione 1671 4 176 270 214 109
+demolisci-stazione 3934
+demolisci-stazione 1502
+rottama-auto 4325 212
+demolisci-stazione 1662
+pianifica-percorso 2584 4588
+pianifica-percorso 872 3720
+pianifica-percorso 4836 634
+aggiungi-auto 4310 264
+pianifica-percorso 2093 3823
+aggiungi-auto 2382 223
+aggiungi-stazione 2246 1 34
+aggiungi-stazione 2711 3 130 88 156
+pianifica-percorso 4870 2093
+pianifica-percorso 1685 3091
+aggiungi-auto 2399 242
+pianifica-percorso 1129 1693
+demolisci-stazione 1304
+rottama-auto 2182 999
+pianifica-percorso 3938 2405
+demolisci-stazione 3501
+rottama-auto 4935 999
+aggiungi-stazione 2039 3 17 112 297
+pianifica-percorso 4337 994
+pianifica-percorso 2239 3718
+rottama-auto 2014 35
+pianifica-percorso 3358 2425
+rottama-auto 4281 156
+pianifica-percorso 1835 2753
+pianifica-percorso 4836 1361
+pianifica-percorso 349 3136
+rottama-auto 1361 22
+pianifica-percorso 2710 3572
+rottama-auto 3002 69
+rottama-auto 1066 249
+aggiungi-auto 3823 289
+pianifica-percorso 1925 1784
+pianifica-percorso 4565 1491
+pianifica-percorso 27 1823
+rottama-auto 555 999
+aggiungi-stazione 2014 1 171
+pianifica-percorso 1239 168
+pianifica-percorso 1509 3572
+aggiungi-stazione 4390 2 293 227
+pianifica-percorso 1273 2732
+aggiungi-stazione 2530 4 77 200 141 109
+pianifica-percorso 1509 2937
+aggiungi-stazione 2414 3 119 286 195
+aggiungi-stazione 3175 4 165 63 70 263
+aggiungi-auto 4935 240
+demolisci-stazione 3946
+pianifica-percorso 3091 4601
+demolisci-stazione 664
+aggiungi-auto 4588 233
+aggiungi-stazione 2870 3 236 152 249
+aggiungi-stazione 2747 5 138 156 177 84 55
+aggiungi-auto 2277 163
+aggiungi-auto 4605 73
+aggiungi-stazione 4771 6 102 159 89 52 219 290
+aggiungi-auto 1376 152
+pianifica-percorso 4836 1373
+pianifica-percorso 2831 3001
+pianifica-percorso 3016 3572
+rottama-auto 1671 14
+pianifica-percorso 4804 1876
+aggiungi-auto 1159 208
+demolisci-stazione 3956
+rottama-auto 4838 125
+demolisci-stazione 603
+pianifica-percorso 3108 4220
+aggiungi-auto 1775 187
+aggiungi-auto 1851 11
+aggiungi-stazione 4836 2 238 242
+aggiungi-auto 3599 179
+demolisci-stazione 1273
+pianifica-percorso 4096 3720
+aggiungi-auto 4780 116
+aggiungi-stazione 743 6 35 198 120 141 37 265
+pianifica-percorso 349 2753
+pianifica-percorso 4771 809
+pianifica-percorso 2039 2098
+pianifica-percorso 4804 1700
+rottama-auto 2671 999
+aggiungi-auto 3508 150
+pianifica-percorso 1200 4771
+pianifica-percorso 1200 349
+pianifica-percorso 1784 2973
+demolisci-stazione 6373
+pianifica-percorso 3493 4780
+aggiungi-stazione 1172 3 261 272 205
+rottama-auto 4804 112
+demolisci-stazione 6523
+pianifica-percorso 1854 2458
+aggiungi-auto 1548 261
+demolisci-stazione 6641
+pianifica-percorso 3260 3615
+pianifica-percorso 3108 4652
+pianifica-percorso 4522 1993
+aggiungi-stazione 4699 2 152 149
+pianifica-percorso 4765 315
+aggiungi-stazione 2769 3 34 203 38
+pianifica-percorso 3948 1641
+rottama-auto 1373 15
+pianifica-percorso 4281 4522
+pianifica-percorso 2174 2137
+demolisci-stazione 6121
+aggiungi-stazione 4765 3 49 184 82
+aggiungi-stazione 3164 2 233 279
+aggiungi-auto 3870 223
+pianifica-percorso 4377 1517
+aggiungi-auto 3016 261
+pianifica-percorso 2937 1155
+aggiungi-auto 4096 11
+pianifica-percorso 555 2711
+rottama-auto 2425 37
+aggiungi-auto 2388 55
+pianifica-percorso 2425 555
+rottama-auto 2455 209
+pianifica-percorso 3164 2747
+aggiungi-auto 2989 109
+rottama-auto 2710 298
+pianifica-percorso 2277 456
+aggiungi-auto 2711 191
+pianifica-percorso 4935 3863
+pianifica-percorso 4838 4855
+aggiungi-stazione 3307 5 176 264 109 270 109
+demolisci-stazione 6068
+demolisci-stazione 4780
+aggiungi-stazione 1612 2 89 26
+aggiungi-stazione 4478 6 238 140 230 135 284 289
+pianifica-percorso 3947 975
+aggiungi-auto 1300 268
+rottama-auto 4478 999
+pianifica-percorso 1778 4220
+pianifica-percorso 1851 2732
+aggiungi-auto 2299 85
+pianifica-percorso 2425 4586
+rottama-auto 3119 999
+rottama-auto 3115 79
+pianifica-percorso 4279 4601
+pianifica-percorso 1685 1854
+pianifica-percorso 2870 1685
+pianifica-percorso 4935 1797
+aggiungi-auto 1361 231
+aggiungi-auto 2804 211
+pianifica-percorso 1641 3175
+rottama-auto 1993 187
+rottama-auto 315 999
+rottama-auto 2523 203
+rottama-auto 1087 185
+aggiungi-stazione 761 5 273 140 216 141 266
+aggiungi-auto 1361 297
+pianifica-percorso 3136 3091
+pianifica-percorso 2064 4381
+pianifica-percorso 4310 1784
+aggiungi-stazione 386 1 151
+aggiungi-auto 366 169
+rottama-auto 4690 23
+pianifica-percorso 2910 2455
+rottama-auto 62 267
+pianifica-percorso 4870 4105
+pianifica-percorso 4220 4838
+aggiungi-stazione 2504 4 191 54 77 276
+aggiungi-auto 555 241
+pianifica-percorso 1509 1415
+aggiungi-auto 4683 23
+pianifica-percorso 634 1671
+pianifica-percorso 1778 3863
+pianifica-percorso 1671 1087
+aggiungi-auto 1851 99
+aggiungi-stazione 411 2 56 265
+aggiungi-auto 3671 75
+pianifica-percorso 2239 1466
+rottama-auto 1395 120
+demolisci-stazione 6130
+rottama-auto 4281 999
+demolisci-stazione 2504
+pianifica-percorso 4836 3557
+aggiungi-auto 30 23
+pianifica-percorso 4935 1854
+demolisci-stazione 168
+aggiungi-auto 3671 294
+demolisci-stazione 6693
+rottama-auto 4590 67
+aggiungi-auto 3615 49
+aggiungi-stazione 2271 6 115 22 229 210 134 136
+aggiungi-auto 2753 77
+aggiungi-stazione 4935 5 153 114 62 230 145
+aggiungi-auto 4699 144
+aggiungi-stazione 3569 5 239 271 277 152 217
+aggiungi-auto 2176 156
+pianifica-percorso 2711 3863
+demolisci-stazione 6177
+rottama-auto 634 248
+aggiungi-stazione 4021 3 57 91 35
+pianifica-percorso 366 411
+aggiungi-stazione 2681 1 147
+aggiungi-auto 2671 145
+aggiungi-auto 1548 126
+rottama-auto 4859 999
+aggiungi-stazione 3266 3 206 32 58
+rottama-auto 4383 999
+pianifica-percorso 3927 4220
+pianifica-percorso 3908 3115
+rottama-auto 2271 115
+pianifica-percorso 3671 3260
+demolisci-stazione 6225
+pianifica-percorso 3938 3948
+pianifica-percorso 2290 2277
+pianifica-percorso 4117 3175
+pianifica-percorso 2239 4586
+aggiungi-auto 2399 186

@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include <stdlib.h>
+#include <malloc.h>
 #include <string.h>
 
 typedef enum Color{
@@ -131,7 +131,7 @@ Node *popMid(List *l, ListNode* x){
 Tree* crea_albero(){
     Tree* T = malloc(sizeof(Tree));
     Node *nil = malloc(sizeof(Node));
-    nil->p=nil; nil->right=nil; nil->left=nil; nil->color=black; nil->key=0;
+    nil->p=nil; nil->right=nil; nil->left=nil; nil->color=black;
     T->nil = nil;
     T->root = nil;
     return T;

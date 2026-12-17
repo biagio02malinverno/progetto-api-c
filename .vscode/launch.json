@@ -2,18 +2,18 @@
   "version": "0.2.0",
   "configurations": [
     {
-      "name": "Debug progetto-api (input: test/esempio.txt)",
+      "name": "Debug progetto-api (input: test/input.txt)",
       "type": "cppdbg",
       "request": "launch",
       "program": "${workspaceFolder}/build/progetto-api",
       "windows": { "program": "${workspaceFolder}/build/progetto-api.exe" },
-      "args": ["<", "${workspaceFolder}/test/esempio.txt"],
+      "args": ["<", "${workspaceFolder}/test/input.txt"],
       "cwd": "${workspaceFolder}",
       "stopAtEntry": false,
       "externalConsole": false,
       "MIMode": "gdb",
       "osx": { "MIMode": "lldb" },
-      "preLaunchTask": "Compila progetto-api"
+      "preLaunchTask": "Compila (debug)"
     }
   ]
 }

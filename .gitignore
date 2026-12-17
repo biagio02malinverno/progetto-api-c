@@ -1,9 +1,2 @@
 build/
-output/
-# i file di test grandi si rigenerano con demo.bat / demo.sh (stesso seed = stesso file)
-test/piccolo.txt
-test/medio.txt
-test/grande.txt
-test/enorme.txt
-test/personalizzato.txt
 *.exe
